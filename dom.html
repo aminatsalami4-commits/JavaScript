@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./fontawesome-free-6.5.1-web/css/all.min.css">
+    <title>Document</title>
+    <style>
+        .heading{
+            font-size: 2rem;
+        }
+
+        .highlight{
+            color: red;
+        }
+
+        body{
+            background-color: #fff;
+            color: #000;
+            transition: 0.3s ease;
+        }
+
+        .switchBtn{
+            margin-top: 2rem;
+            padding: .7rem .9rem;
+            border: none;
+            border-radius: 10px;
+            background-color: hsl(200, 100%, 45%);
+            cursor: pointer;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .switchBtn:hover{
+            opacity:.8rem;
+        }
+
+        .dark-mode{
+             background-color: #000;
+            color: #fff; 
+        }
+    </style>
+
+</head>
+<body>
+    <button id="toggleBtn" class="switchBtn">Switch to Dark Mode
+        <!-- <i class="fa-solid fa-sun"></i> -->
+    </button>
+    <h1 id="intro">Welcome to DOM</h1>
+
+    <h2 id="intro">I love JavaScript</h2>
+
+    <p class="element">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus reiciendis suscipit adipisci tempore aut? Aliquam dolore ab architecto assumenda earum, autem dolor mollitia facilis provident magnam maiores ut cumque saepe?</p>
+
+    <p class="element">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita quo aut accusamus velit ipsa ut eveniet. Quas maxime, pariatur ut voluptatum nulla at voluptatibus! Consectetur illo minima ut similique enim.</p>
+
+    <h3>Favourite fruits</h3>
+
+    <ul>
+        <li>Banana</li>
+        <li>Grape</li>
+        <li>Watermelon</li>
+        <li>Apple</li>
+    </ul>
+
+    <h3>Favourite food</h3>
+    
+    <ul>
+        <li>Beans and Plantain</li>
+        <li>Pounded yam and Egusi soup</li>
+        <li>Fried rice and Turkey</li>
+        <li>Yam and Egg</li>
+    </ul>
+
+        <form action="" id="form">
+        <input type="text" placeholder = "Type something...." required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <div class="container">
+        <h2>This is a child header</h2>
+    </div>
+    <img id="image" src="./images/beach.jfif" alt="A serene beach">
+
+    <P class="info"> I want to change the html element completely.</P>
+
+    <input type="text" id="name" placeholder="Enter your name">
+    <button id="show">Show Name</button>
+
+    <h4 id="display"></h4>
+
+    <img id="img" src="./images/beach.jfif" alt="A serene beach">
+    <button type="submit" id="imgBtn">Click</button>
+
+    <h3 id="title" class="heading">Class list is fun</h3>
+    <button id="btn">Change Style</button>
+
+    <script src="./dom.js"></script>
+</body>
+</html>
